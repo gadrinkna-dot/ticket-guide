@@ -1,0 +1,92 @@
+1:"$Sreact.fragment"
+2:I[2619,["619","static/chunks/619-ba102abea3e3d0e4.js","953","static/chunks/app/blog/%5Bslug%5D/page-7c62b71350a724c8.js"],""]
+3:I[9766,[],""]
+4:I[8924,[],""]
+6:I[4431,[],"OutletBoundary"]
+8:I[5278,[],"AsyncMetadataOutlet"]
+a:I[4431,[],"ViewportBoundary"]
+c:I[4431,[],"MetadataBoundary"]
+d:"$Sreact.suspense"
+f:I[7150,[],""]
+:HL["/ticket-guide/_next/static/css/4b05fb2eb31379eb.css","style"]
+0:{"P":null,"b":"-uum9jvQO-vPllGn3pEo9","p":"/ticket-guide","c":["","blog","avoid-ticket-scams",""],"i":false,"f":[[["",{"children":["blog",{"children":[["slug","avoid-ticket-scams","d"],{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/ticket-guide/_next/static/css/4b05fb2eb31379eb.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"th","children":[["$","head",null,{"children":[["$","link",null,{"rel":"alternate","type":"application/rss+xml","title":"กดบัตรคอนเสิร์ตให้ได้จริง","href":"/ticket-guide/rss.xml"}],["$","link",null,{"rel":"llms","href":"/ticket-guide/llms.txt"}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://gadrinkna-dot.github.io/ticket-guide/#organization\",\"name\":\"กดบัตรคอนเสิร์ตให้ได้จริง\",\"url\":\"https://gadrinkna-dot.github.io/ticket-guide/\",\"description\":\"คลังความรู้เรื่องกดบัตรคอนเสิร์ตในไทย รวมวิธีเตรียมตัว ระบบคิวทำงานยังไง เปรียบเทียบแพลตฟอร์มขายบัตร และวิธีเลี่ยงบัตรผี อัปเดตจากประสบการณ์จริง\",\"sameAs\":[\"https://github.com/gadrinkna-dot\"]},{\"@type\":\"WebSite\",\"@id\":\"https://gadrinkna-dot.github.io/ticket-guide/#website\",\"url\":\"https://gadrinkna-dot.github.io/ticket-guide/\",\"name\":\"กดบัตรคอนเสิร์ตให้ได้จริง\",\"description\":\"คลังความรู้เรื่องกดบัตรคอนเสิร์ตในไทย รวมวิธีเตรียมตัว ระบบคิวทำงานยังไง เปรียบเทียบแพลตฟอร์มขายบัตร และวิธีเลี่ยงบัตรผี อัปเดตจากประสบการณ์จริง\",\"inLanguage\":\"th\",\"publisher\":{\"@id\":\"https://gadrinkna-dot.github.io/ticket-guide/#organization\"}}]}"}}]]}],["$","body",null,{"children":[["$","a",null,{"href":"#main","className":"skip","children":"ข้ามไปเนื้อหา"}],["$","header",null,{"className":"site-header","children":["$","div",null,{"className":"wrap header-inner","children":[["$","$L2",null,{"href":"/","className":"brand","children":"กดบัตรคอนเสิร์ตให้ได้จริง"}],["$","nav",null,{"aria-label":"เมนูหลัก","children":[["$","$L2",null,{"href":"/","children":"หน้าแรก"}],["$","$L2",null,{"href":"/faq/","children":"คำถามพบบ่อย"}]]}]]}]}],["$","main",null,{"id":"main","className":"wrap","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","h1",null,{"children":"ไม่พบหน้านี้"}],["$","p",null,{"children":"ลิงก์อาจเปลี่ยนไปแล้ว หรือพิมพ์ที่อยู่ผิด"}],["$","p",null,{"children":["$","$L2",null,{"href":"/","children":"← กลับหน้าแรก"}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","footer",null,{"className":"site-footer","children":["$","div",null,{"className":"wrap","children":[["$","p",null,{"children":["กดบัตรคอนเสิร์ตให้ได้จริง"," — ","คลังความรู้เรื่องการกดบัตรคอนเสิร์ตในไทย"]}],["$","p",null,{"className":"muted","children":"เนื้อหาเป็นข้อมูลทั่วไปจากประสบการณ์ผู้ใช้ ไม่ใช่ตัวแทนจำหน่ายบัตร เงื่อนไขแต่ละงานให้ยึดตามประกาศทางการของผู้จัด"}],["$","p",null,{"className":"muted","children":[["$","a",null,{"href":"/ticket-guide/llms.txt","children":"llms.txt"}]," · ",["$","a",null,{"href":"/ticket-guide/rss.xml","children":"RSS"}]," · ",["$","a",null,{"href":"/ticket-guide/sitemap.xml","children":"Sitemap"}]]}]]}]}]]}]]}]]}],{"children":["blog",["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["slug","avoid-ticket-scams","d"],["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":["$L5",null,["$","$L6",null,{"children":["$L7",["$","$L8",null,{"promise":"$@9"}]]}]]}],{},null,false]},null,false]},null,false]},null,false],["$","$1","h",{"children":[null,[["$","$La",null,{"children":"$Lb"}],null],["$","$Lc",null,{"children":["$","div",null,{"hidden":true,"children":["$","$d",null,{"fallback":null,"children":"$Le"}]}]}]]}],false]],"m":"$undefined","G":["$f",[]],"s":false,"S":true}
+10:T1409,{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","@id":"https://gadrinkna-dot.github.io/ticket-guide/blog/avoid-ticket-scams/#article","headline":"วิธีเลี่ยงบัตรผีและมิจฉาชีพขายบัตรคอนเสิร์ต","description":"สัญญาณเตือนของบัตรปลอม วิธีตรวจสอบผู้ขายต่อ และสิ่งที่ต้องทำถ้าโดนโกงแล้ว","abstract":"วิธีเลี่ยงบัตรผีที่ได้ผลที่สุดคือซื้อจากช่องทางทางการเท่านั้น ถ้าจำเป็นต้องซื้อต่อจากคนอื่น ให้เลี่ยงการโอนเงินตรงเข้าบัญชีส่วนตัว ตรวจชื่อบัญชีกับฐานข้อมูลโกงออนไลน์ก่อน และระวังบัตรที่ผูกกับชื่อผู้ซื้อเดิมซึ่งมักเข้างานไม่ได้แม้จะเป็นบัตรจริง","keywords":"บัตรผี, โกงบัตรคอนเสิร์ต, ซื้อบัตรต่อ, มิจฉาชีพขายบัตร","inLanguage":"th","datePublished":"2026-08-15","dateModified":"2026-08-18","wordCount":156,"mainEntityOfPage":{"@type":"WebPage","@id":"https://gadrinkna-dot.github.io/ticket-guide/blog/avoid-ticket-scams/"},"author":{"@type":"Organization","name":"TicketGuide","url":"https://github.com/gadrinkna-dot"},"publisher":{"@id":"https://gadrinkna-dot.github.io/ticket-guide/#organization"},"isAccessibleForFree":true,"speakable":{"@type":"SpeakableSpecification","cssSelector":[".answer-box","h1"]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"หน้าแรก","item":"https://gadrinkna-dot.github.io/ticket-guide/"},{"@type":"ListItem","position":2,"name":"วิธีเลี่ยงบัตรผีและมิจฉาชีพขายบัตรคอนเสิร์ต","item":"https://gadrinkna-dot.github.io/ticket-guide/blog/avoid-ticket-scams/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"บัตรที่ซื้อต่อจากคนอื่นใช้เข้างานได้ไหม","acceptedAnswer":{"@type":"Answer","text":"ขึ้นกับประเภทบัตร ถ้าเป็นบัตรกระดาษที่ไม่ผูกชื่อมักใช้ได้ แต่ถ้าเป็น e-ticket ที่ผูกกับบัญชีหรือชื่อผู้ซื้อเดิม หลายงานตรวจบัตรประชาชนหน้างานและปฏิเสธไม่ให้เข้า ต้องเช็กเงื่อนไขของงานนั้นก่อนจ่ายเงิน"}},{"@type":"Question","name":"สัญญาณอะไรบอกว่าน่าจะเป็นมิจฉาชีพ","acceptedAnswer":{"@type":"Answer","text":"เร่งให้โอนภายในไม่กี่นาที ขอโอนเข้าบัญชีบุคคลธรรมดาที่ชื่อไม่ตรงกับคนคุย ราคาถูกผิดปกติ บัญชีโซเชียลเพิ่งสร้างหรือไม่มีประวัติ ปฏิเสธการวิดีโอคอลให้ดูบัตร และไม่ยอมใช้ระบบคนกลาง"}},{"@type":"Question","name":"โดนโกงแล้วทำอะไรได้บ้าง","acceptedAnswer":{"@type":"Answer","text":"รวบรวมหลักฐานทั้งแชท สลิป และข้อมูลบัญชีปลายทาง แจ้งธนาคารต้นทางทันทีเพื่อขออายัด และแจ้งความออนไลน์ที่ระบบรับแจ้งความออนไลน์ของตำรวจ ยิ่งแจ้งเร็วยิ่งมีโอกาสระงับเงินได้"}},{"@type":"Question","name":"จ่ายผ่านระบบคนกลางปลอดภัยกว่าจริงไหม","acceptedAnswer":{"@type":"Answer","text":"ปลอดภัยกว่าการโอนตรง เพราะเงินไม่ถึงมือผู้ขายจนกว่าจะยืนยันว่าได้รับของ แต่ต้องเป็นระบบคนกลางที่มีตัวตนชัดเจน มิจฉาชีพบางรายสร้างหน้าเว็บคนกลางปลอมขึ้นมาเอง"}}]}]}5:["$","article",null,{"children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$10"}}],["$","nav",null,{"aria-label":"เส้นทาง","className":"crumbs","children":[["$","$L2",null,{"href":"/","children":"หน้าแรก"}]," ",["$","span",null,{"aria-hidden":"true","children":"›"}]," ",["$","span",null,{"children":"วิธีเลี่ยงบัตรผีและมิจฉาชีพขายบัตรคอนเสิร์ต"}]]}],["$","h1",null,{"children":"วิธีเลี่ยงบัตรผีและมิจฉาชีพขายบัตรคอนเสิร์ต"}],["$","p",null,{"className":"meta","children":["เผยแพร่ ",["$","time",null,{"dateTime":"2026-08-15","children":"2026-08-15"}]," · ","อัปเดตล่าสุด ",["$","time",null,{"dateTime":"2026-08-18","children":"2026-08-18"}]," · ","อ่าน ",1," นาที"]}],["$","section",null,{"className":"answer-box","aria-labelledby":"answer","children":[["$","h2",null,{"id":"answer","children":"คำตอบสั้น"}],["$","p",null,{"children":"วิธีเลี่ยงบัตรผีที่ได้ผลที่สุดคือซื้อจากช่องทางทางการเท่านั้น ถ้าจำเป็นต้องซื้อต่อจากคนอื่น ให้เลี่ยงการโอนเงินตรงเข้าบัญชีส่วนตัว ตรวจชื่อบัญชีกับฐานข้อมูลโกงออนไลน์ก่อน และระวังบัตรที่ผูกกับชื่อผู้ซื้อเดิมซึ่งมักเข้างานไม่ได้แม้จะเป็นบัตรจริง"}]]}],"$L11",false,"$L12","$L13"]}]
+14:T1cd0,<h2>ทำไมบัตรผีถึงระบาด</h2>
+<p>เมื่อบัตรหมดในไม่กี่นาที แต่ยังมีคนอยากดูอีกมาก ตลาดขายต่อจึงเกิดขึ้นทันที และเป็นจุดที่มิจฉาชีพเข้ามา เพราะคนซื้อกำลังอยู่ในอารมณ์รีบและกลัวพลาด</p>
+<p>ความรีบคือสิ่งที่มิจฉาชีพต้องการที่สุด แทบทุกเคสจึงมีประโยคทำนองว่า &quot;มีคนจองอยู่ ถ้าไม่โอนใน 10 นาทีจะขายคนอื่น&quot;</p>
+<p><strong>ถ้ารู้สึกว่าถูกเร่ง ให้ถือว่าเป็นสัญญาณอันตราย ไม่ใช่โอกาส</strong></p>
+<h2>สัญญาณเตือน</h2>
+<table>
+<thead>
+<tr>
+<th>สัญญาณ</th>
+<th>ทำไมน่าสงสัย</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>เร่งให้โอนทันที</td>
+<td>ตัดเวลาที่คุณจะตรวจสอบ</td>
+</tr>
+<tr>
+<td>ราคาถูกกว่าหน้าบัตรมาก</td>
+<td>ของแท้ที่คนแย่งกันไม่มีเหตุให้ขายขาดทุน</td>
+</tr>
+<tr>
+<td>ชื่อบัญชีไม่ตรงกับคนที่คุย</td>
+<td>ปกติเป็นบัญชีม้า</td>
+</tr>
+<tr>
+<td>บัญชีโซเชียลเพิ่งสร้าง</td>
+<td>ไม่มีประวัติให้ตรวจสอบ</td>
+</tr>
+<tr>
+<td>ไม่ยอมวิดีโอคอลให้ดูบัตร</td>
+<td>มักไม่มีบัตรอยู่จริง</td>
+</tr>
+<tr>
+<td>ปฏิเสธระบบคนกลาง</td>
+<td>ต้องการเงินเข้ามือทันที</td>
+</tr>
+<tr>
+<td>ส่งรูปบัตรที่มีลายน้ำหรือมุมภาพเดิม ๆ</td>
+<td>รูปเอามาจากคนอื่น</td>
+</tr>
+<tr>
+<td>อ้างว่าโอนแล้วจะส่ง e-ticket ทีหลัง</td>
+<td>ไม่มีอะไรผูกมัดหลังได้เงิน</td>
+</tr>
+</tbody></table>
+<h2>ขั้นตอนตรวจสอบก่อนโอน</h2>
+<ol>
+<li><strong>ขอวิดีโอคอล</strong> ให้ผู้ขายเปิดบัญชีในแอปหรือเว็บแพลตฟอร์มให้ดูสด ๆ พร้อมเลขออร์เดอร์ ไม่ใช่แค่ส่งรูป</li>
+<li><strong>เช็กชื่อและเลขบัญชี</strong> กับฐานข้อมูลแจ้งเตือนบัญชีโกงออนไลน์ และลองค้นชื่อ เบอร์ เลขบัญชีในกูเกิล</li>
+<li><strong>ดูประวัติบัญชีผู้ขาย</strong> อายุบัญชี โพสต์เก่า เพื่อนร่วม รีวิวจากผู้ซื้อรายก่อน</li>
+<li><strong>เช็กเงื่อนไขงาน</strong> ว่าบัตรใบนี้โอนสิทธิ์ได้จริงไหม บางงานผูกชื่อและตรวจบัตรประชาชนหน้างาน</li>
+<li><strong>เลือกวิธีจ่ายที่ปลอดภัยกว่า</strong> ระบบคนกลางที่น่าเชื่อถือ หรือนัดเจอตัวจริงในที่สาธารณะ</li>
+</ol>
+<h2>บัตรจริงที่ใช้ไม่ได้</h2>
+<p>เรื่องที่คนมองข้ามคือ <strong>บัตรอาจเป็นของแท้ แต่ยังเข้างานไม่ได้</strong></p>
+<ul>
+<li>e-ticket ที่ผูกกับบัญชีผู้ซื้อเดิม และงานตรวจบัตรประชาชนตรงทางเข้า</li>
+<li>บัตรที่ซื้อผ่านโปรพรีเซลของธนาคาร ซึ่งบางงานบังคับให้แสดงบัตรเครดิตใบที่ใช้ซื้อ</li>
+<li>ผู้ขายส่ง QR ให้ แต่ยังเข้าบัญชีตัวเองได้และออก QR ใหม่ทับได้</li>
+</ul>
+<p>ก่อนจ่าย ให้อ่านเงื่อนไขการโอนสิทธิ์ของงานนั้นจากประกาศผู้จัดโดยตรง ถ้าไม่ชัดเจน ให้ถือว่าโอนสิทธิ์ไม่ได้</p>
+<h2>ถ้าโดนโกงแล้ว</h2>
+<p>ทำตามลำดับนี้ให้เร็วที่สุด เพราะโอกาสอายัดเงินลดลงตามเวลา</p>
+<ol>
+<li><strong>เก็บหลักฐานทันที</strong> แคปแชททั้งหมด สลิปโอน โปรไฟล์ผู้ขาย เลขบัญชีปลายทาง</li>
+<li><strong>โทรแจ้งธนาคารต้นทาง</strong> ขอแจ้งเหตุและขออายัดบัญชีปลายทาง ธนาคารมีสายด่วนรับเรื่องนี้โดยเฉพาะ</li>
+<li><strong>แจ้งความออนไลน์</strong> ผ่านระบบรับแจ้งความออนไลน์ของสำนักงานตำรวจแห่งชาติ จะได้เลขรับแจ้งไว้ใช้ต่อ</li>
+<li><strong>แจ้งแพลตฟอร์มที่เกิดเหตุ</strong> เพื่อให้ปิดบัญชีผู้ขาย ลดคนที่จะโดนต่อ</li>
+<li><strong>เตือนคนอื่น</strong> โพสต์ข้อมูลบัญชีในกลุ่มเตือนภัย</li>
+</ol>
+<h2>หลักคิดสั้น ๆ</h2>
+<p>ซื้อจากช่องทางทางการเสมอเมื่อทำได้ ถ้าต้องซื้อต่อ ให้ยอมจ่ายแพงขึ้นเล็กน้อยเพื่อความปลอดภัย ดีกว่าเสียทั้งเงินและไม่ได้ดู และถ้ามีอะไรที่รู้สึกไม่ชอบมาพากล ให้เชื่อความรู้สึกนั้น คอนเสิร์ตมีอีก เงินที่โอนไปแล้วมักไม่กลับมา</p>
+11:["$","div",null,{"className":"prose","dangerouslySetInnerHTML":{"__html":"$14"}}]
+12:["$","section",null,{"aria-labelledby":"faq","children":[["$","h2",null,{"id":"faq","children":"คำถามที่พบบ่อย"}],["$","dl",null,{"className":"faq","children":[["$","div","บัตรที่ซื้อต่อจากคนอื่นใช้เข้างานได้ไหม",{"children":[["$","dt",null,{"children":"บัตรที่ซื้อต่อจากคนอื่นใช้เข้างานได้ไหม"}],["$","dd",null,{"children":"ขึ้นกับประเภทบัตร ถ้าเป็นบัตรกระดาษที่ไม่ผูกชื่อมักใช้ได้ แต่ถ้าเป็น e-ticket ที่ผูกกับบัญชีหรือชื่อผู้ซื้อเดิม หลายงานตรวจบัตรประชาชนหน้างานและปฏิเสธไม่ให้เข้า ต้องเช็กเงื่อนไขของงานนั้นก่อนจ่ายเงิน"}]]}],["$","div","สัญญาณอะไรบอกว่าน่าจะเป็นมิจฉาชีพ",{"children":[["$","dt",null,{"children":"สัญญาณอะไรบอกว่าน่าจะเป็นมิจฉาชีพ"}],["$","dd",null,{"children":"เร่งให้โอนภายในไม่กี่นาที ขอโอนเข้าบัญชีบุคคลธรรมดาที่ชื่อไม่ตรงกับคนคุย ราคาถูกผิดปกติ บัญชีโซเชียลเพิ่งสร้างหรือไม่มีประวัติ ปฏิเสธการวิดีโอคอลให้ดูบัตร และไม่ยอมใช้ระบบคนกลาง"}]]}],["$","div","โดนโกงแล้วทำอะไรได้บ้าง",{"children":[["$","dt",null,{"children":"โดนโกงแล้วทำอะไรได้บ้าง"}],["$","dd",null,{"children":"รวบรวมหลักฐานทั้งแชท สลิป และข้อมูลบัญชีปลายทาง แจ้งธนาคารต้นทางทันทีเพื่อขออายัด และแจ้งความออนไลน์ที่ระบบรับแจ้งความออนไลน์ของตำรวจ ยิ่งแจ้งเร็วยิ่งมีโอกาสระงับเงินได้"}]]}],["$","div","จ่ายผ่านระบบคนกลางปลอดภัยกว่าจริงไหม",{"children":[["$","dt",null,{"children":"จ่ายผ่านระบบคนกลางปลอดภัยกว่าจริงไหม"}],["$","dd",null,{"children":"ปลอดภัยกว่าการโอนตรง เพราะเงินไม่ถึงมือผู้ขายจนกว่าจะยืนยันว่าได้รับของ แต่ต้องเป็นระบบคนกลางที่มีตัวตนชัดเจน มิจฉาชีพบางรายสร้างหน้าเว็บคนกลางปลอมขึ้นมาเอง"}]]}]]}]]}]
+13:["$","p",null,{"className":"back","children":["$","$L2",null,{"href":"/","children":"← กลับหน้าแรก"}]}]
+b:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0f172a"}]]
+7:null
+9:{"metadata":[["$","title","0",{"children":"วิธีเลี่ยงบัตรผีและมิจฉาชีพขายบัตรคอนเสิร์ต — TicketGuide"}],["$","meta","1",{"name":"description","content":"สัญญาณเตือนของบัตรปลอม วิธีตรวจสอบผู้ขายต่อ และสิ่งที่ต้องทำถ้าโดนโกงแล้ว"}],["$","meta","2",{"name":"application-name","content":"กดบัตรคอนเสิร์ตให้ได้จริง"}],["$","link","3",{"rel":"author","href":"https://github.com/gadrinkna-dot"}],["$","meta","4",{"name":"author","content":"TicketGuide"}],["$","meta","5",{"name":"keywords","content":"บัตรผี,โกงบัตรคอนเสิร์ต,ซื้อบัตรต่อ,มิจฉาชีพขายบัตร"}],["$","meta","6",{"name":"creator","content":"TicketGuide"}],["$","meta","7",{"name":"publisher","content":"TicketGuide"}],["$","meta","8",{"name":"robots","content":"index, follow"}],["$","meta","9",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","10",{"name":"category","content":"guide"}],["$","link","11",{"rel":"canonical","href":"https://gadrinkna-dot.github.io/ticket-guide/blog/avoid-ticket-scams/"}],["$","meta","12",{"property":"og:title","content":"วิธีเลี่ยงบัตรผีและมิจฉาชีพขายบัตรคอนเสิร์ต"}],["$","meta","13",{"property":"og:description","content":"สัญญาณเตือนของบัตรปลอม วิธีตรวจสอบผู้ขายต่อ และสิ่งที่ต้องทำถ้าโดนโกงแล้ว"}],["$","meta","14",{"property":"og:url","content":"https://gadrinkna-dot.github.io/ticket-guide/blog/avoid-ticket-scams/"}],["$","meta","15",{"property":"og:site_name","content":"กดบัตรคอนเสิร์ตให้ได้จริง"}],["$","meta","16",{"property":"og:locale","content":"th_TH"}],["$","meta","17",{"property":"og:type","content":"article"}],["$","meta","18",{"property":"article:published_time","content":"2026-08-15"}],["$","meta","19",{"property":"article:modified_time","content":"2026-08-18"}],["$","meta","20",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","21",{"name":"twitter:title","content":"วิธีเลี่ยงบัตรผีและมิจฉาชีพขายบัตรคอนเสิร์ต"}],["$","meta","22",{"name":"twitter:description","content":"สัญญาณเตือนของบัตรปลอม วิธีตรวจสอบผู้ขายต่อ และสิ่งที่ต้องทำถ้าโดนโกงแล้ว"}]],"error":null,"digest":"$undefined"}
+e:"$9:metadata"
