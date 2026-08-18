@@ -1,0 +1,10 @@
+node_modules/
+.next/
+out/
+.env*.local
+.DS_Store
+*.log
+public/llms.txt
+public/llms-full.txt
+public/rss.xml
+public/faq.json
