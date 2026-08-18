@@ -62,15 +62,18 @@ npm run build      # สร้างไฟล์ static ที่ out/
 
 ## Deploy
 
-push ขึ้น branch `main` แล้ว GitHub Actions จะ build และ deploy ไป GitHub Pages ให้เอง
+**ดับเบิลคลิกไฟล์ `อัปเดตเว็บ.bat`** เท่านั้น — มันจะ build, push โค้ด, และอัปโหลดเว็บขึ้นออนไลน์ให้ครบในคลิกเดียว
 
-ตั้งค่าครั้งเดียวที่ repo → **Settings → Pages → Source: GitHub Actions**
+เว็บออนไลน์: https://gadrinkna-dot.github.io/ticket-guide/
+
+เบื้องหลังคือ push ไฟล์ในโฟลเดอร์ `out/` ไปที่ branch `gh-pages` แล้ว GitHub Pages เสิร์ฟจาก branch นั้น
+(ไม่ได้ใช้ GitHub Actions เพราะต้องขอสิทธิ์ `workflow` เพิ่ม ซึ่งไม่จำเป็น)
 
 ## ใช้โดเมนของตัวเอง
 
 1. เพิ่มไฟล์ `public/CNAME` ใส่ชื่อโดเมน เช่น `ticketguide.com`
 2. ตั้ง DNS ชี้มาที่ GitHub Pages
-3. ใน `.github/workflows/deploy.yml` เปลี่ยน `NEXT_PUBLIC_BASE_PATH` เป็นค่าว่าง และ `NEXT_PUBLIC_SITE_URL` เป็นโดเมนใหม่
+3. ในไฟล์ `อัปเดตเว็บ.bat` เปลี่ยน `NEXT_PUBLIC_BASE_PATH` เป็นค่าว่าง และ `NEXT_PUBLIC_SITE_URL` เป็นโดเมนใหม่
 
 ## หลัง deploy ควรทำ
 
